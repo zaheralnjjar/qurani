@@ -1,0 +1,6 @@
+{
+  "name": "Qurani Watch & Companion",
+  "description": "An interactive, highly polished simulation and PWA of 'Qurani' on Samsung Galaxy Watch 8 Classic (Wear OS) & Smartphone Companion. Fully offline-capable and installable directly onto phones and WearOS watches with infinite scroll Quran reader.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <!-- Dark luxury background gradient -->
+    <radialGradient id="bgGrad" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#1c1917" />
+      <stop offset="100%" stop-color="#0c0a09" />
+    </radialGradient>
+    
+    <!-- Rich gold/amber gradient for the icon -->
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FCD34D" />
+      <stop offset="50%" stop-color="#F59E0B" />
+      <stop offset="100%" stop-color="#B45309" />
+    </linearGradient>
+
+    <!-- Soft glow filter -->
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="8" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+  </defs>
+
+  <!-- Circular background -->
+  <circle cx="256" cy="256" r="240" fill="url(#bgGrad)" stroke="#F59E0B" stroke-width="4" stroke-opacity="0.3" />
+
+  <!-- Outer Elegant Islamic Star/Pattern Ring -->
+  <circle cx="256" cy="256" r="220" fill="none" stroke="url(#goldGrad)" stroke-width="1.5" stroke-dasharray="10, 15" opacity="0.6" />
+  <circle cx="256" cy="256" r="205" fill="none" stroke="url(#goldGrad)" stroke-width="0.5" opacity="0.4" />
+
+  <!-- Center Group with Glow -->
+  <g filter="url(#glow)">
+    <!-- Stylized Quran Stand (Rehal) -->
+    <path d="M 176 340 L 336 340 L 300 370 L 212 370 Z" fill="url(#goldGrad)" opacity="0.8" />
+    <path d="M 212 370 L 300 370 L 256 410 Z" fill="#B45309" />
+
+    <!-- Open Book (Holy Quran) Pages -->
+    <!-- Left Page -->
+    <path d="M 256 310 C 210 310, 160 280, 140 230 C 140 180, 180 150, 256 165 Z" fill="url(#goldGrad)" stroke="#78350F" stroke-width="2" />
+    <!-- Right Page -->
+    <path d="M 256 310 C 302 310, 352 280, 372 230 C 372 180, 332 150, 256 165 Z" fill="url(#goldGrad)" stroke="#78350F" stroke-width="2" />
+
+    <!-- Book Inner Lines (Representing text lines) -->
+    <path d="M 170 210 Q 210 220, 246 200" fill="none" stroke="#78350F" stroke-width="2.5" stroke-linecap="round" opacity="0.7" />
+    <path d="M 165 235 Q 210 245, 246 225" fill="none" stroke="#78350F" stroke-width="2.5" stroke-linecap="round" opacity="0.7" />
+    <path d="M 160 260 Q 210 270, 246 250" fill="none" stroke="#78350F" stroke-width="2.5" stroke-linecap="round" opacity="0.7" />
+
+    <path d="M 342 210 Q 302 220, 266 200" fill="none" stroke="#78350F" stroke-width="2.5" stroke-linecap="round" opacity="0.7" />
+    <path d="M 347 235 Q 302 245, 266 225" fill="none" stroke="#78350F" stroke-width="2.5" stroke-linecap="round" opacity="0.7" />
+    <path d="M 352 260 Q 302 270, 266 250" fill="none" stroke="#78350F" stroke-width="2.5" stroke-linecap="round" opacity="0.7" />
+
+    <!-- Decorative Islamic Star in Center Head -->
+    <polygon points="256,105 261,118 274,118 264,127 268,140 256,131 244,140 248,127 238,118 251,118" fill="url(#goldGrad)" />
+    <!-- Islamic Calligraphy Silhouette / Emblem at the book fold -->
+    <path d="M 256 165 L 256 310" fill="none" stroke="#78350F" stroke-width="3" />
+  </g>
+</svg>

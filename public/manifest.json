@@ -1,0 +1,19 @@
+{
+  "name": "القرآن الكريم - للساعة والهاتف",
+  "short_name": "القرآن الكريم",
+  "description": "تطبيق القرآن الكريم الكامل المخصص لساعات WearOS الذكية والهواتف المحمولة مع ميزة التمرير اللانهائي والقراءة دون اتصال بالإنترنت.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#F59E0B",
+  "orientation": "any",
+  "categories": ["books", "reference", "utilities"],
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "192x192 512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
